@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – MIVino</title>
+<style>body{font-family:sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;line-height:1.5}</style>
+</head>
+<body>
+<h1>Datenschutzerklärung für die App MIVino</h1>
+<p>Stand: 25. Dezember 2026</p>
+
+<h2>Verantwortlich</h2>
+<p>Markus Ihle<br><a href="mailto:cyberbastler@duck.com">cyberbastler@duck.com</a></p>
+
+<h2>Welche Daten die App verarbeitet</h2>
+<p>MIVino speichert die Angaben, die du zu deinen Weinen einträgst (z. B. Name, Jahrgang, Bestand,
+Lagerort, Preis, Notizen), auf deinem Gerät. Der Entwickler erhält diese Daten nicht. Die App hat
+keine Benutzerkonten, keine Werbung und keine eigenen Analyse- oder Tracking-Dienste. Zu den Scannern von Google siehe unten.</p>
+
+<h2>Abgleich mit deinem eigenen Netzwerkspeicher</h2>
+<p>Wenn du einen Netzwerkspeicher (NAS) einrichtest, überträgt die App deine Weindaten per SMB
+dorthin und liest sie von dort. Ziel und Zugangsdaten legst du selbst fest. Das Kennwort wird auf
+dem Gerät verschlüsselt gespeichert und nur zur Anmeldung an diesem Speicher verwendet. Der Abgleich
+läuft nur über WLAN, LAN oder VPN.</p>
+
+<h2>Etikett automatisch finden</h2>
+<p>Nur auf Knopfdruck wird ein Foto an die Gemini-API gesendet, um den Ausschnitt vorzuschlagen.</p>
+<h2>Nachschlagen bei Weinhändlern</h2>
+<p>Zum Ergänzen der Angaben fragt die App Weingut und Name eines erfassten Weins bei vipino-wein.de ab.
+Dabei erfährt der Shop wie bei jedem Seitenaufruf auch die IP-Adresse des Geräts. Die Websuche (Google) öffnet sich
+nur auf Knopfdruck in deinem Browser, ebenso die Suche nach einem Flaschenbild (Google Bilder) mit Weingut, Name und
+Jahrgang; dort gelten die Bedingungen von Google. Ein Bild, das du an MIVino teilst, wird ohne Metadaten gespeichert,
+sobald du es bestätigst. Mit „Liste teilen“ geht deine Nachkaufliste samt Bestand und zuletzt bezahltem Preis an die App,
+die du auswählst. Von dir geteilter Seitentext geht nach deiner Bestätigung an Google Gemini. Teilst du statt des Textes einen Link,
+geht nach deiner Bestätigung die vollständige Adresse an Google Gemini, und Google ruft die Seite ab.</p>
+<h2>KI-Vorschläge (Google Gemini)</h2>
+<p>Tippst du bei einem Wein auf „KI-Vorschläge“, sucht die App zuerst bei vipino-wein.de (Weingut und Name) und mit
+der Google-Suche der Gemini-API (siehe unten) nach Angaben. Danach sendet die App dessen Name, Weingut, Jahrgang, Typ, Rebsorten,
+Land, Region, Trinkfenster und „Passt zu“ an die Gemini-API. Bei der KI-Prüfung mehrerer Weine geschieht das für jeden von
+dir ausgewählten Wein; Shop und Google-Suche lassen sich dort abschalten. Noch nicht geprüfte Vorschläge bleiben auf dem Gerät. Notizen, Bewertung, Preis, Lagerort und Bestand werden nicht gesendet.</p>
+<h2>Websuche durch die KI (Google Gemini mit Google-Suche)</h2>
+<p>Nur wenn du auf „Im Web suchen“ oder „KI-Vorschläge“ tippst oder mehrere Weine mit „Auch im Web suchen“ prüfen lässt,
+sendet die App Name, Weingut, Jahrgang und, falls gespeichert, die EAN (Barcode-Nummer) des Weins sowie die Namen der gesuchten Felder an die Gemini-API,
+die damit bei Google nach Seiten des Händlers VINOS (vinos.de) und anderer Anbieter sucht und gefundene Seiten abruft. Das geschieht auch, wenn bei dem Wein keine Angabe fehlt. Die App selbst ruft vinos.de nicht auf. Werden Rebsorten, Land oder Region gesucht, gehen auch die in deinem Bestand dafür verwendeten Schreibweisen mit. Google speichert Anfrage und Antwort dafür nach eigenen Angaben 30 Tage.
+Gefundene Angaben bleiben auf dem Gerät, bis du sie geprüft oder verworfen hast.</p>
+<h2>Fragen zum Vorrat (Google Gemini)</h2>
+<p>Stellst du unter „KI fragen“ eine Frage, sendet die App die Frage sowie Name, Weingut, Jahrgang, Typ, Rebsorten,
+Land, Region, Trinkfenster und „Passt zu“ aller vorhandenen Weine an die Gemini-API. Preise, Notizen und Lagerorte werden nicht gesendet.</p>
+<h2>Auslesen von Etikettenfotos (Google Gemini)</h2>
+<p>Nur wenn du in der App einen eigenen API-Schlüssel hinterlegst und Fotos auslesen lässt, sendet die
+App die Etikettenfotos an die Gemini-API von Google. Aufnahmeort und andere Metadaten werden vorher
+entfernt; was auf den Fotos zu sehen ist, wird übertragen. Es gelten die Bedingungen und die
+Datenschutzerklärung von Google. Der Schlüssel wird verschlüsselt auf dem Gerät gespeichert. Die
+Fotos bleiben außerdem auf deinen Geräten und, falls eingerichtet, auf deinem Netzwerkspeicher.</p>
+
+<p>Teilst du den Text einer Bestellbestätigung mit der App oder fügst ihn ein, entfernt die App
+erkennbare persönliche Angaben und zeigt dir den Text. Erst wenn du ihn absendest, geht er an die
+Gemini-API. Die Erkennung kann Angaben übersehen; prüfe den Text. Die App hat keinen Zugriff auf
+dein Postfach und speichert den Mailtext nicht.</p>
+<p>Eine Bestellung kannst du auch als Foto, Screenshot oder PDF einlesen. Bei Bildern wählst du den Ausschnitt, nur
+dieser geht an die Gemini-API. Ein PDF wird nach einer Warnung vollständig gesendet, auch mit Name, Anschrift und
+Zahlungsangaben darin. Die App bewahrt Bild und PDF nach dem Einlesen nicht auf.</p>
+<p>Ein Foto bei „Flasche entnehmen“ und „Foto zu vorhandenem Wein“ geht ebenfalls an die Gemini-API, um den
+Wein zu erkennen. Beim Auslesen von Etiketten, Bestellungen und Weinseiten sendet die App außerdem die in deinem
+Bestand verwendeten Rebsorten, Länder und Regionen mit, damit neue Weine dieselbe Schreibweise bekommen.</p>
+
+<h2>Dokumenten- und Barcode-Scanner (Google Play-Dienste)</h2>
+<p>Tippst du auf „Scannen“, „Etikett scannen“, „Beleg scannen“ oder „Barcode scannen“, öffnet sich ein Scanner der Google Play-Dienste. Er verarbeitet
+das Kamerabild auf deinem Gerät und gibt der App nur das fertige Bild oder die Barcode-Nummer. Google erhebt dabei nach
+eigenen Angaben zur Fehlersuche und Nutzungsauswertung technische Daten: Angaben zu Gerät und App, Geräte- und
+Installationskennungen, Leistungswerte, Fehlercodes und Nutzungsereignisse. Bilder nennt Google dabei nicht. Ein gescanntes Etikett oder
+ein Beleg geht erst an die Gemini-API, wenn du es wie oben beschrieben auslesen lässt.</p>
+
+<h2>Berechtigungen</h2>
+<p>Internet und Netzwerkstatus: für den Abgleich mit deinem Netzwerkspeicher und das Auslesen der Etiketten. Fotos nimmt die Kamera-App deines Geräts oder der Scanner der Google Play-Dienste auf.</p>
+
+<h2>Speicherdauer und Löschen</h2>
+<p>Die Daten auf dem Gerät werden entfernt, wenn du den App-Speicher löschst oder die App
+deinstallierst. In der App gelöschte Weine bleiben als gelöscht markierte Dateien erhalten,
+damit die Löschung auf andere Geräte übertragen wird. Ein Jahr nach dem Löschen entfernt die App sie
+endgültig, auch auf deinem Netzwerkspeicher. Alles Weitere löschst du dort selbst.</p>
+
+<h2>Deine Rechte</h2>
+<p>Bei Fragen zum Datenschutz wende dich an die oben genannte Adresse. Du hast außerdem das Recht,
+dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+</body>
+</html>
